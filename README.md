@@ -201,20 +201,6 @@ picotool reboot
 - `src/services/remote_shell/`: Telnet remote shell
 - `src/services/out/`: output routing wrappers (shell / log)
 - `boards/`: board configs and Flash layout JSON
-- `docs/`: requirements / design / archive docs
-
----
-
-## Documentation index
-
-- Flash layout and littlefs preservation:
-  - `docs/flash-layout-littlefs-preserve-需求与归档.md`
-  - `docs/design-flash-layout-littlefs-preserve-开发包与实现设计.md`
-- Telnet shell:
-  - `docs/telnet-shell-需求与归档.md`
-  - `docs/design-telnet-shell-开发包与实现设计.md`
-- Command addition guideline:
-  - `docs/CMD命令新增规范.md`
 
 ---
 

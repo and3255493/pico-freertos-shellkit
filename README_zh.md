@@ -201,20 +201,6 @@ picotool reboot
 - `src/services/remote_shell/`：Telnet 远程 Shell
 - `src/services/out/`：输出路由封装（shell / log）
 - `boards/`：板级配置与 Flash 布局 JSON
-- `docs/`：需求/设计/归档文档
-
----
-
-## 文档索引
-
-- Flash 分区与 littlefs 保留：
-  - `docs/flash-layout-littlefs-preserve-需求与归档.md`
-  - `docs/design-flash-layout-littlefs-preserve-开发包与实现设计.md`
-- Telnet Shell：
-  - `docs/telnet-shell-需求与归档.md`
-  - `docs/design-telnet-shell-开发包与实现设计.md`
-- 命令新增规范：
-  - `docs/CMD命令新增规范.md`
 
 ---
 
