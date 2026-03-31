@@ -1,0 +1,13 @@
+/* FreeRTOS 诊断 */
+    SHELL_CMD_ITEM(SHELL_CMD_PERMISSION(SHELL_PERM_USER) | SHELL_CMD_TYPE(SHELL_TYPE_CMD_MAIN) | SHELL_CMD_DISABLE_RETURN, cpu,
+                     shell_cmd_cpu, FreeRTOS task CPU time percent),
+    SHELL_CMD_ITEM(SHELL_CMD_PERMISSION(SHELL_PERM_USER) | SHELL_CMD_TYPE(SHELL_TYPE_CMD_MAIN) | SHELL_CMD_DISABLE_RETURN, cpu_cores,
+                     shell_cmd_cpu_cores, core0/core1 busy percent cpu_cores [sec]),
+    SHELL_CMD_ITEM(SHELL_CMD_PERMISSION(SHELL_PERM_USER) | SHELL_CMD_TYPE(SHELL_TYPE_CMD_MAIN) | SHELL_CMD_DISABLE_RETURN, ps,
+                     shell_cmd_tasks, same as tasks),
+    SHELL_CMD_ITEM(SHELL_CMD_PERMISSION(SHELL_PERM_USER) | SHELL_CMD_TYPE(SHELL_TYPE_CMD_MAIN) | SHELL_CMD_DISABLE_RETURN, stack,
+                     shell_cmd_stack, stack [task] HWM words default current),
+    SHELL_CMD_ITEM(SHELL_CMD_PERMISSION(SHELL_PERM_USER) | SHELL_CMD_TYPE(SHELL_TYPE_CMD_MAIN) | SHELL_CMD_DISABLE_RETURN, uptime,
+                     shell_cmd_uptime, tick uptime),
+    SHELL_CMD_ITEM(SHELL_CMD_PERMISSION(SHELL_PERM_USER) | SHELL_CMD_TYPE(SHELL_TYPE_CMD_MAIN) | SHELL_CMD_DISABLE_RETURN, heap,
+                     shell_cmd_heap, heap free min-ever total),

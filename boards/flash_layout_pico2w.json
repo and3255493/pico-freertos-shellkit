@@ -1,0 +1,12 @@
+{
+  "board": "pico2w",
+  "flash_size_bytes": 4194304,
+  "app_offset_bytes": 0,
+  "fs_meta_size_bytes": 65536,
+  "fs_size_bytes": 2097152,
+  "policy": {
+    "auto_format": false,
+    "format_requires_root": true
+  }
+}
+

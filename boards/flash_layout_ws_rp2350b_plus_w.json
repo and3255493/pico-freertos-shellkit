@@ -1,0 +1,12 @@
+{
+  "board": "ws_rp2350b_plus_w",
+  "flash_size_bytes": 16777216,
+  "app_offset_bytes": 0,
+  "fs_meta_size_bytes": 65536,
+  "fs_size_bytes": 10485760,
+  "policy": {
+    "auto_format": false,
+    "format_requires_root": true
+  }
+}
+
